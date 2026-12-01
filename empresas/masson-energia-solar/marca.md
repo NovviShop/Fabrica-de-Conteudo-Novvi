@@ -7,7 +7,10 @@ Empresa de energia solar fotovoltaica. Conteúdo principal: Instagram (Reels, ca
 - Serviços (residencial, comercial, rural, manutenção, financiamento): PREENCHER
 - WhatsApp / link da bio: PREENCHER
 - @ do Instagram: PREENCHER
-- Cores e fontes da marca: PREENCHER
+- Logo: `empresas/masson-energia-solar/logo.jpg` (símbolo angular amarelo e preto + "MASSON / ENERGIA SOLAR")
+- Cores: amarelo-ouro `#F2C200`–`#D4AB00` (marca, destaques), preto `#0C0C0A` (texto, símbolo), off-white `#F4F0ED` (fundo); placas solares claras e luz de sol como textura
+- Fonte (aparência): sans geométrica larga e em negrito ("MASSON"), caixa alta espaçada para o subtítulo
+- Estilo visual: forte, premium e luminoso. Amarelo e preto sobre fundo claro.
 - Pessoa do clone no HeyGen (nome e cargo): PREENCHER
 
 ## Público

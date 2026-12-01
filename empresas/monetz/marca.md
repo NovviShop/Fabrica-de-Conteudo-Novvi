@@ -7,6 +7,10 @@ Empresa de crédito e empréstimo que atende **somente Jaú (SP) e região**. Co
 - Como opera (correspondente bancário de qual instituição, ou outro): PREENCHER. **Obrigatório para anunciar.**
 - Endereço físico em Jaú / WhatsApp: PREENCHER
 - @ do Instagram: PREENCHER
+- Logo: `empresas/monetz/logo.jpg` (selo octogonal dourado com "m" branco)
+- Cores: azul-marinho `#012B41` (fundo/títulos), amarelo `#FFC904` (fundo/destaque), dourado `#B59F65` (selo), branco `#FFFFFF`
+- Fonte (aparência): sans geométrica tipo Montserrat, títulos em negrito e azul-marinho
+- Slogan atual: "Crédito rápido e descomplicado". Pode usar como assinatura, mas "rápido" se refere ao atendimento, nunca a "aprovação na hora" ou "sem análise".
 - Pessoa do clone no HeyGen (nome e cargo): PREENCHER
 - Cidades da região atendidas: PREENCHER (sugestão para confirmar: Jaú, Bariri, Bocaina, Dois Córregos, Mineiros do Tietê, Itapuí, Barra Bonita, Igaraçu do Tietê, Pederneiras, Brotas, Torrinha)
 

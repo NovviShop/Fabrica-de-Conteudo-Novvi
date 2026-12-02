@@ -25,6 +25,8 @@ Passe para cada agente: a pasta da peça, o pedido original e o formato.
 
 `<empresa>` = `masson`, `novvi` ou `monetz`. As etapas 3 e 4 podem rodar em paralelo.
 
+A descrição curta de cada chamada começa com empresa e função, por exemplo "Masson pesquisa dia nublado". É por ela (e pelo nome do agente) que o escritório do Pixel Office sabe qual boneco vai para a mesa.
+
 Pedido para mais de uma empresa: rode as equipes **em paralelo, uma linha por empresa**, cada uma na própria pasta.
 
 ## 3. Revisão

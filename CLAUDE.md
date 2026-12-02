@@ -13,21 +13,36 @@ Repositório que funciona como uma "fábrica" com 3 mini empresas, cada uma prod
 Cada pasta de empresa tem:
 
 - `marca.md`: quem é a empresa, tom de voz, público, o que pode e o que não pode dizer. **Ler sempre antes de criar.**
-- `entregas/`: tudo o que foi produzido, um arquivo por peça ou lote, nomeado `AAAA-MM-DD-tema.md`.
+- `entregas/`: tudo o que foi produzido, uma pasta por peça ou lote, nomeada `AAAA-MM-DD-tema/`, com um arquivo por etapa (`01-pesquisa.md` … `05-revisao.md`).
 
 Modelos compartilhados ficam em `modelos/`.
 
-## Funcionários (subagentes)
+## Equipes (subagentes)
 
-Cada empresa tem um subagente em `.claude/agents/`: `masson`, `novvi` e `monetz`. Pedido de conteúdo de uma empresa vai para o subagente dela. Pedido para mais de uma empresa: dispare os subagentes em paralelo, um por empresa.
+Cada empresa tem a **própria equipe**, com 5 funções, em `.claude/agents/`. As equipes não se misturam.
+
+| Função | Masson | Novvi | Monetz | Gera |
+|---|---|---|---|---|
+| Pesquisa | `masson-pesquisa` | `novvi-pesquisa` | `monetz-pesquisa` | `01-pesquisa.md` (com fontes) |
+| Roteiro | `masson-roteiro` | `novvi-roteiro` | `monetz-roteiro` | `02-roteiro.md` |
+| Edição | `masson-edicao` | `novvi-edicao` | `monetz-edicao` | `03-edicao.md` (script HeyGen, cenas, telas, briefing de fotos) |
+| Social media | `masson-social` | `novvi-social` | `monetz-social` | `04-social.md` (pronto para postar) |
+| Revisão | `masson-revisao` | `novvi-revisao` | `monetz-revisao` | `05-revisao.md` (aprova ou reprova) |
+
+Quem coordena é o **maestro**: a sessão principal, seguindo a skill `maestro`. Ele chama as etapas em ordem e devolve para correção o que a revisão reprovar. Pedido para mais de uma empresa: uma linha de produção por empresa, em paralelo.
+
+Os agentes são gerados por `ferramentas/gerar_agentes.py`. Para mudar uma regra de função ou de empresa, edite o script e rode de novo:
+
+```bash
+python ferramentas/gerar_agentes.py .claude/agents
+```
 
 ## Como trabalhar
 
-1. Identifique a empresa do pedido. Se não estiver claro, pergunte.
-2. Leia `empresas/<empresa>/marca.md` e o modelo de `modelos/` que corresponde ao formato.
+1. Pedido de conteúdo: siga a skill `maestro`.
+2. Identifique a empresa do pedido. Se não estiver claro, pergunte.
 3. Campos marcados `PREENCHER` em `marca.md` ainda não foram informados. Não invente dados (telefone, preço, taxa, endereço, número de clientes): deixe `[PREENCHER: ...]` no texto e avise.
-4. Salve a entrega em `empresas/<empresa>/entregas/` e mostre um resumo no chat.
-5. Escreva sempre em português do Brasil.
+4. Escreva sempre em português do Brasil.
 
 ## Regras que valem para as três
 
@@ -45,6 +60,23 @@ export AGENT_BROWSER_EXECUTABLE_PATH=/opt/pw-browsers/chromium
 
 Na sessão na nuvem, cada site precisa estar liberado na rede do ambiente.
 
+## Ver a fábrica trabalhando (Pixel Office, recomendado)
+
+O [Pixel Office](https://github.com/fedevgonzalez/pixel-office) é uma versão mais completa do Pixel Agents: servidor próprio, pets e galeria. Ele lê as sessões em `~/.claude/projects/` sem instalar hooks. O mapa da fábrica usa só móveis embutidos, então não precisa do tileset pago.
+
+```bash
+# uma vez: clonar ao lado deste repo e compilar
+git clone https://github.com/fedevgonzalez/pixel-office.git ../pixel-office
+cd ../pixel-office && pnpm install && cd webview-ui && pnpm install && cd .. && pnpm build
+
+# gerar e instalar o mapa da fábrica (faça backup de ~/.pixel-office/layout.json se já existir)
+python ../fabrica-de-conteudo-novvi/ferramentas/pixel-office-layout.py fabrica.source.json
+node tools/layout-tool.mjs compile fabrica.source.json ~/.pixel-office/layout.json
+
+# rodar e abrir http://localhost:3300
+node standalone-server.js
+```
+
 ## Ver a fábrica trabalhando (Pixel Agents)
 
 O [Pixel Agents](https://github.com/pixel-agents-hq/pixel-agents) mostra cada sessão do Claude Code e cada subagente como um bonequinho num escritório em pixel art. Ele lê as sessões do computador onde roda, então precisa estar no mesmo computador do Claude Code:
@@ -52,4 +84,10 @@ O [Pixel Agents](https://github.com/pixel-agents-hq/pixel-agents) mostra cada se
 - VS Code: instalar a extensão "Pixel Agents" e abrir o painel ao lado do terminal.
 - Navegador: `npx pixel-agents` e abrir o endereço que ele imprimir.
 
-No editor de Layout, crie 3 Áreas (Masson, Novvi, Monetz) para cada equipe ter sua mesa.
+O escritório (3 salas com 5 estações cada, mais a mesa do Maestro e o lounge) é gerado por `ferramentas/pixel-agents-layout.py`, que grava `~/.pixel-agents/layout.json`. Faça backup desse arquivo antes de rodar e recarregue a página depois:
+
+```bash
+python ferramentas/pixel-agents-layout.py ~/.pixel-agents/layout.json
+```
+
+Para ver o nome de cada estação, ligue *Show Areas* nas configurações do Pixel Agents. Os subagentes aparecem perto da sessão que os chamou, não na mesa da função.

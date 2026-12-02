@@ -11,4 +11,4 @@ description: Produz conteúdo de vendas para a Novvi — títulos, descrições 
 4. Fotos: siga `modelos/briefing-fotos.md`.
 5. Legenda: siga `modelos/legenda-instagram.md`.
 6. Para pesquisar concorrentes ou títulos que vendem, use a skill `agent-browser` (o site precisa estar liberado na rede).
-7. Salve em `empresas/novvi/entregas/AAAA-MM-DD-produto.md` e resuma no chat.
+7. A produção passa pela equipe Novvi (skill `maestro`). Cada etapa salva o próprio arquivo em `empresas/novvi/entregas/AAAA-MM-DD-produto/`. O maestro resume no chat.

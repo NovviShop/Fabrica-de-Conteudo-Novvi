@@ -120,3 +120,23 @@ Padrão (seção "Fatos com fonte"): tipo de peça + público + modelo/caimento 
 - [PREENCHER: perguntas dos clientes no anúncio, se houver]
 - [PREENCHER: título atual exibido na Shopee, se for diferente do link]
 Como enviar: prints do app/site (topo do anúncio, galeria, descrição, variações, tabela, avaliações) ou, pela central do vendedor, o relatório do item.
+
+## Dados lidos no anúncio (Chrome do usuário, 2026-12-02, pelo maestro)
+
+Fonte: página do anúncio aberta na conta novvi_shop_. Esta seção substitui os [PREENCHER] da seção anterior onde houver dado.
+
+- **Título:** "Calça Cargo de Botão Larga Feminina Streetwear Calça Feminina Wide Leg" (selo "Indicado").
+- **Números:** nota 4.6 de 5, 168 avaliações (5★ 140, 4★ 8, 3★ 11, 2★ 4, 1★ 5), 90 com comentário, 29 com mídia, 298 vendidos, 521 favoritos.
+- **Preço:** R$ 54,86 em Oferta Relâmpago (de R$ 90,00, -39%); 10x R$ 6,29; frete grátis com cupom; cupons de loja 70%/2%/4%/6%. Envio de Jaú, SP.
+- **Variações:** cores Preta, Jeans Claro (esgotada na hora da leitura), Bege; tamanhos 36 (esgotado), 38, 40, 42, 44. 34 unidades disponíveis.
+- **Fotos:** pelo menos 5 na galeria (modelo de corpo inteiro, preta e bege, detalhe de cintura). Vídeo: não confirmado.
+- **Atributos:** estampa lisa; estilo básico/de rua; perna larga; comprimento longo; "estilo de calça: Militar"; ocasião casual; origem Brasil; composição do tecido NÃO informada nos atributos.
+- **Guia de tamanhos da Shopee:** em S/M/L/XL (comprimento 96/98/100/102, cintura 30/30/32/34, quadril 51/52/57/59 cm), enquanto as variações são 36 a 44. Não bate com a grade vendida.
+- **Descrição:** texto genérico com emojis, fala em "calça cargo unissex" (o título diz feminina), "algodão ou tecidos mistos" (não diz qual é), conversão "P veste 36 a 38, M 40 a 42, G 42 a 44" (42 aparece em M e em G), e tabela "Cargo Jeans" P/M/G/GG com cintura, cintura esticada, quadril e barra. Avisa que troca é difícil.
+- **Avaliações ruins (1 a 3★), temas:**
+  - Qualidade/acabamento: costura branca aparecendo por fora, sujeira na parte interna, "mal costurada", "cheio de papel dentro" (1★, preta 38, com fotos).
+  - Diferente da foto: "não veio igual da foto, veio manchada" (1★, jeans claro 36).
+  - Tamanho: "ficou muito pequena apesar de pedir um número a mais" (1★, jeans claro 38).
+  - Tecido fino: "jeans fino, parece social", "tecido bem fino" (3★, bege).
+  - Despacho: "demorou quase sete dias pra fazer o envio" (1★, fev/2025).
+  - Positivo recorrente: corte e caimento elogiados, bom custo-benefício pelo preço.

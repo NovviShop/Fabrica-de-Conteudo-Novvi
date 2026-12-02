@@ -50,6 +50,10 @@ python ferramentas/gerar_agentes.py .claude/agents
 - Conteúdo realista feito com IA deve ser sinalizado como IA na publicação (rótulo "Informações de IA" da Meta / "conteúdo gerado por IA" no TikTok).
 - Nada de promessas que a empresa não pode provar (economia exata, aprovação garantida, "melhor do Brasil").
 
+## Produzir o vídeo (Hypit)
+
+A skill `hypit` (em `.claude/skills/hypit`, de [hypit-ai/hypit](https://github.com/hypit-ai/hypit)) transforma o pacote da etapa de edição (`03-edicao.md`) em vídeo: legendas, B-roll, motion graphics e geração com IA, ou clona a estrutura de um vídeo de referência. Ela precisa do executável `@hypit/hypit` (Node 22.15+), que a própria skill ajuda a instalar no primeiro uso. Geração por modelo é paga no serviço escolhido: combine conta e orçamento com o usuário antes de gastar. Ao clonar a estrutura de uma referência, troque pessoa, texto e marca: nada de copiar conteúdo de terceiros. A licença permite uso comercial próprio e os vídeos gerados são do usuário.
+
 ## Navegador (agent-browser)
 
 A skill `agent-browser` (em `.claude/skills/`) permite abrir sites, tirar prints e pesquisar concorrentes e anúncios. Instalação: `npm i -g agent-browser`. Em ambientes que já têm Chromium (ex.: sessão na nuvem), aponte para ele em vez de baixar outro:

@@ -17,6 +17,10 @@ Cada pasta de empresa tem:
 
 Modelos compartilhados ficam em `modelos/`.
 
+## Funcionários (subagentes)
+
+Cada empresa tem um subagente em `.claude/agents/`: `masson`, `novvi` e `monetz`. Pedido de conteúdo de uma empresa vai para o subagente dela. Pedido para mais de uma empresa: dispare os subagentes em paralelo, um por empresa.
+
 ## Como trabalhar
 
 1. Identifique a empresa do pedido. Se não estiver claro, pergunte.
@@ -40,3 +44,12 @@ export AGENT_BROWSER_EXECUTABLE_PATH=/opt/pw-browsers/chromium
 ```
 
 Na sessão na nuvem, cada site precisa estar liberado na rede do ambiente.
+
+## Ver a fábrica trabalhando (Pixel Agents)
+
+O [Pixel Agents](https://github.com/pixel-agents-hq/pixel-agents) mostra cada sessão do Claude Code e cada subagente como um bonequinho num escritório em pixel art. Ele lê as sessões do computador onde roda, então precisa estar no mesmo computador do Claude Code:
+
+- VS Code: instalar a extensão "Pixel Agents" e abrir o painel ao lado do terminal.
+- Navegador: `npx pixel-agents` e abrir o endereço que ele imprimir.
+
+No editor de Layout, crie 3 Áreas (Masson, Novvi, Monetz) para cada equipe ter sua mesa.
